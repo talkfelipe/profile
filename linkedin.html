@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zippy Byte · LinkedIn (demo)</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    body{background:linear-gradient(120deg,#7928CA,#2AFADF);font-family:Inter,system-ui,sans-serif;color:#0f172a;padding:24px}
+    .card{max-width:920px;margin:20px auto;background:rgba(255,255,255,0.95);border-radius:12px;padding:18px;border:1px solid rgba(15,23,42,0.05)}
+    .ln-header{display:flex;gap:16px;align-items:center}
+    .ln-avatar{width:88px;height:88px;border-radius:12px;object-fit:cover;border:2px solid #7B2FF7}
+    .headline{color:#7B2FF7;font-weight:700;margin:0}
+    .sub{color:#64748b;margin-top:6px}
+    .section{padding-top:12px;border-top:1px solid rgba(15,23,42,0.04);margin-top:12px}
+    a.back{display:inline-block;margin-bottom:12px;color:#5B5BF7;text-decoration:none}
+  </style>
+</head>
+<body>
+  <a class="back" href="/index.html">← Back to profile</a>
+
+  <main class="card">
+    <header class="ln-header">
+      <img class="ln-avatar" src="/zippy-avatar-512.png" alt="Zippy Byte avatar" onerror="this.src='https://i.pravatar.cc/150?img=3'">
+      <div>
+        <h1 style="margin:0">Zippy Byte</h1>
+        <p class="headline">Front-end Developer • Animated UI • JavaScript Enthusiast</p>
+        <p class="sub">Tokyo, Japan · Open to freelance</p>
+      </div>
+      <div style="margin-left:auto">
+        <a class="btn" href="mailto:zippy@example.dev">Message</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h3 style="margin:0 0 8px">About</h3>
+      <p style="margin:0;color:#263044">I craft playful, accessible interfaces and tiny utilities. I test boundaries with animation and a healthy dose of curiosity.</p>
+    </section>
+
+    <section class="section">
+      <h3 style="margin:0 0 8px">Experience</h3>
+      <div style="margin-bottom:10px">
+        <strong>Freelance Front-end Developer</strong><br>
+        <small class="sub">2022 — present • Remote</small>
+        <p style="margin:6px 0 0;color:#263044">Built micro-apps, landing pages and interactive demos. Focus on animation, accessibility and clean code.</p>
+      </div>
+
+      <div>
+        <strong>UI Engineer (Contract) — Widget Labs</strong><br>
+        <small class="sub">2020 — 2022 • Tokyo</small>
+        <p style="margin:6px 0 0;color:#263044">Implemented component libraries and design-token migrations.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 style="margin:0 0 8px">Skills</h3>
+      <p style="margin:0;color:#263044">HTML · CSS · JavaScript · Ruby · Animations · Accessibility</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>zippy-byte · GitHub (demo)</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    body{background:linear-gradient(120deg,#7928CA,#2AFADF);font-family:Inter,system-ui,sans-serif;color:#0f172a;padding:24px}
+    .card{max-width:920px;margin:20px auto;background:rgba(255,255,255,0.95);border-radius:12px;padding:18px;border:1px solid rgba(15,23,42,0.05)}
+    .gh-header{display:flex;gap:16px;align-items:center}
+    .gh-avatar{width:88px;height:88px;border-radius:12px;object-fit:cover;border:2px solid #7B2FF7}
+    .gh-username{margin:0;color:#7B2FF7;font-weight:700}
+    .gh-meta{color:#64748b;margin-top:6px}
+    .repos{margin-top:14px;display:grid;gap:12px}
+    .repo{padding:12px;border-radius:10px;background:#fff;border:1px solid rgba(15,23,42,0.04)}
+    a.back{display:inline-block;margin-bottom:12px;color:#5B5BF7;text-decoration:none}
+    .meta{color:#64748b;font-size:.95rem}
+  </style>
+</head>
+<body>
+  <a class="back" href="/index.html">← Back to profile</a>
+
+  <main class="card" role="main">
+    <header class="gh-header">
+      <img class="gh-avatar" src="/zippy-avatar-512.png" alt="Zippy Byte avatar" onerror="this.src='https://i.pravatar.cc/150?img=3'">
+      <div>
+        <h1 class="gh-username">zippy-byte</h1>
+        <div class="meta">Freelance Web Developer • Tokyo (remote)</div>
+        <div class="gh-meta">Loves animated interfaces & intentional bugs 🐛 → features ✨</div>
+      </div>
+    </header>
+
+    <section class="repos" aria-label="repositories">
+      <div class="repo">
+        <h3 style="margin:0 0 6px">focusflow</h3>
+        <div class="meta">Pomodoro + Tasks — tiny Sinatra demo with vanilla JS</div>
+        <p style="margin:8px 0 0;color:#263044">Simple, dependable, and a little bit loud. Perfect for demos and portfolio screenshots.</p>
+      </div>
+
+      <div class="repo">
+        <h3 style="margin:0 0 6px">glitchy-bubbles</h3>
+        <div class="meta">CSS experiments — animated blobs & hover chaos</div>
+      </div>
+
+      <div class="repo">
+        <h3 style="margin:0 0 6px">zippy-snippets</h3>
+        <div class="meta">Tiny Ruby & JS helpers for everyday debugging</div>
+      </div>
+
+      <div class="repo">
+        <h3 style="margin:0 0 6px">meme-commits</h3>
+        <div class="meta">Auto-generated funny commit messages (demo)</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
